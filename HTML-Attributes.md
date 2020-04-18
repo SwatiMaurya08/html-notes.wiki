@@ -15,7 +15,7 @@ HTML links are defined with the `<a>` tag. The link address is specified in the 
 
 **Example:**
 ```html
-`<a href="https://www.w3schools.com">`This is a link`</a>`
+<a href="https://www.w3schools.com">`This is a link </a>
 ```
 
 ### The src Attribute
@@ -73,5 +73,32 @@ Declaring a language is important for accessibility applications (screen readers
 ...
 
 </body>
-````
 </html>
+```
+
+### The title Attribute
+
+Here, a title attribute is added to the `<p>` element. The value of the title attribute will be displayed as a tooltip when you mouse over the paragraph:
+
+**Example:**
+```html
+<p title="I'm a tooltip">
+This is a paragraph.
+</p>
+```
+
+**Attributes and their Desciptions**
+
+1. alt - Specifies an alternative text for an image, when the image cannot be displayed.
+
+2. disabled - Specifies that an input element should be disabled.
+
+3. href - Specifies the URL (web address) for a link.
+
+4. id - Specifies a unique id for an element.
+
+5. src - Specifies the URL (web address) for an image.
+
+6. style - Specifies an inline CSS style for an element.
+
+7.title - Specifies extra information about an element.
