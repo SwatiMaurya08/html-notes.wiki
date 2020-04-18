@@ -19,8 +19,8 @@
 3. The <head> element contains meta information about the document
 4. The <title> element specifies a title for the document
 5. The <body> element contains the visible page content
-6. The <h1> element defines a large heading
-7. The <p> element defines a paragraph
+6. The <head> element defines a large heading
+7. The <para> element defines a paragraph
 
 ## HTML Tags
 
