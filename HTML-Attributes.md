@@ -101,4 +101,4 @@ This is a paragraph.
 
 6. style - Specifies an inline CSS style for an element.
 
-7.title - Specifies extra information about an element.
+7. title - Specifies extra information about an element.
