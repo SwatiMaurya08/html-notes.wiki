@@ -20,6 +20,8 @@ The HTML element is everything from the start tag to the end tag:
 `<br/>`-------------------------------- This is break content
 
 
+
+
 So here `<p>`....`</p>` is an HTML element, `<h1>`...`</h1>` is another HTML element. There are some HTML elements which don't need to be closed, such as `<img.../>`, `<hr />` and `<br />` elements. These are known as void elements.
 
 HTML documents consists of a tree of these elements and they specify how HTML documents should be built, and what kind of content should be placed in what part of an HTML document.
