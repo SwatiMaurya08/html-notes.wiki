@@ -38,7 +38,7 @@ HTML headings are defined with the `<h1>` to `<h6>` tags.
 
 ### HTML Paragraphs
 
-HTML paragraphs are defined with the <p> tag:
+HTML paragraphs are defined with the `<p>` tag:
 
 **Example:**
 
@@ -49,7 +49,7 @@ HTML paragraphs are defined with the <p> tag:
 
 ### HTML Links
 
-HTML links are defined with the <a> tag:
+HTML links are defined with the `<a>` tag:
 
 ```html
 <a href="https://www.w3schools.com">This is a link</a>
@@ -61,7 +61,7 @@ Attributes are used to provide additional information about HTML elements.
 
 ### HTML Images
 
-HTML images are defined with the <img> tag.
+HTML images are defined with the `<img>` tag.
 
 The source file (src), alternative text (alt), width, and height are provided as attributes:
 
@@ -77,4 +77,23 @@ HTML buttons are defined with the <button> tag:
 **Example:**
 ```html
 <button>Click me</button>
+```
+
+### HTML Lists
+
+HTML lists are defined with the `<ul>` (unordered/bullet list) or the `<ol>` (ordered/numbered list) tag, followed by `<li>` tags (list items):
+
+**Example:**
+```html
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>
+
+<ol>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ol>
 ```
