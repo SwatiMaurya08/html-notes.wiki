@@ -59,9 +59,11 @@ When you are talking about computers, if you want to tell a reader to enter some
 This element is usually used in conjunction with the `<pre>` and `<code>` elements to indicate that the content of that element is a variable.
 
 ### Program Output
-The <samp>...</samp> element indicates sample output from a program, and script etc. Again, it is mainly used when documenting programming or coding concepts.
+The `<samp>`...`</samp>` element indicates sample output from a program, and script etc. Again, it is mainly used when documenting programming or coding concepts.
 
 ### Address Text
 
 The `<address>`...`</address>` element is used to contain any address.
+
+
 
