@@ -3,4 +3,5 @@
 3. [HTML Element](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Element)
 4. [HTML Attribute](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Attributes)
 5. [HTML Text Formating](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Text-Formating)
+6. [HTML Phrase Tags](https://github.com/SwatiMaurya08/html-notes/wiki/Phrase-Tags-in--html)
 
