@@ -30,7 +30,7 @@ The content of a `<sub>`...`</sub>` element is written in subscript; the font si
 
 ### Inserted Text
 
-Anything that appears within <ins>...</ins> element is displayed as inserted text.
+Anything that appears within `<ins>`...`</ins>` element is displayed as inserted text.
 
 ## Deleted Text
 
