@@ -5,5 +5,5 @@
 5. [HTML Text Formating](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Text-Formating)
 6. [HTML Phrase Tags](https://github.com/SwatiMaurya08/html-notes/wiki/Phrase-Tags-in--html)
 7. [HTML Comments](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Comments)
-
+8. [HTML Images](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Images)
 
