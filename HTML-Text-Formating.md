@@ -32,7 +32,7 @@ The content of a `<sub>`...`</sub>` element is written in subscript; the font si
 
 Anything that appears within `<ins>`...`</ins>` element is displayed as inserted text.
 
-## Deleted Text
+### Deleted Text
 
 Anything that appears within `<del>`...`</del>` element, is displayed as deleted text.
 
