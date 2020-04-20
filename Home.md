@@ -7,3 +7,4 @@
 7. [HTML Comments](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Comments)
 8. [HTML Images](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Images)
 9. [HTML Lists](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Lists)
+10. [HTML Links](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Links)
