@@ -8,7 +8,7 @@ Here, the border is an attribute of <table> tag and it is used to put a border a
 
 ### Table Heading
 
-Table heading can be defined using `<th>` tag. This tag will be put to replace `<td>` tag, which is used to represent actual data cell. Headings, which are defined in <th> tag are centered and bold by default.
+Table heading can be defined using `<th>` tag. This tag will be put to replace `<td>` tag, which is used to represent actual data cell. Headings, which are defined in `<th>` tag are centered and bold by default.
 
 ### Cellpadding and Cellspacing Attributes
 
