@@ -71,5 +71,20 @@ It's simple to use an image as hyperlink. We just need to use an image inside hy
 
 ## Email Links
 
+### HTML Email Tag
+
+HTML `<a>` tag provides you option to specify an email address to send an email. While using <a> tag as an email tag, you will use mailto: email address along with href attribute. Following is the syntax of using mailto instead of using http.
+```html
+<a href = "mailto: abc@example.com">Send Email</a>
+```
+
+### Default Settings
+
+You can specify a default email subject and email body along with your email address. Following is the example to use default subject and body.
+```html
+<a href = "mailto:abc@example.com?subject = Feedback&body = Message">
+Send Feedback
+```
 
 
+</a>
