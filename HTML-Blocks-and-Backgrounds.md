@@ -12,7 +12,7 @@ Inline elements, on the other hand, can appear within sentences and do not have 
 
 ### Grouping HTML Elements
 
-There are two important tags which we use very frequently to group various other HTML tags (i) `<div>` tag and (ii) <span>` tag
+There are two important tags which we use very frequently to group various other HTML tags (i) `<div>` tag and (ii) `<span>` tag
 
 ### The `<div>` tag
 
