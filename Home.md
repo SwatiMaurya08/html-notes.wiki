@@ -10,3 +10,4 @@
 10. [HTML Links](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Links)
 11. [HTML Frames](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Frames)
 12. [HTML Blocks and Backgrounds](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Blocks-and-Backgrounds)
+13. [HTML Colors and Fonts](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Colors-and-Fonts)
