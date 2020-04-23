@@ -24,3 +24,45 @@ The HTML `<span>` is an inline element and it can be used to group inline-elemen
 
 The difference between the `<span>` tag and the `<div>` tag is that the `<span>` tag is used with inline elements whereas the `<div>` tag is used with block-level elements.
 
+
+## HTML Background
+
+By default, your webpage background is white in color. You may not like it, but no worries. HTML provides you following two good ways to decorate your webpage background.
+
+* HTML Background with Colors
+* HTML Background with Images
+
+### Html Background with Colors
+
+The bgcolor attribute is used to control the background of an HTML element, specifically page body and table backgrounds.
+
+**Note** − The bgcolor attribute deprecated in HTML5. Do not use this attribute.
+```html
+<tagname bgcolor = "color_value"...>
+```
+
+This color_value can be given in any of the following formats −
+```html
+<!-- Format 1 - Use color name -->
+<table bgcolor = "lime" >
+ 
+<!-- Format 2 - Use hex value -->
+<table bgcolor = "#f1f1f1" >
+ 
+<!-- Format 3 - Use color value in RGB terms -->
+<table bgcolor = "rgb(0,0,120)" >
+```
+
+## Html Background with Images
+
+The background attribute can also be used to control the background of an HTML element, specifically page body and table backgrounds. You can specify an image to set background of your HTML page or table.
+
+**Note** − The background attribute deprecated in HTML5. Do not use this attribute.
+
+Following is the syntax to use background attribute with any HTML tag.
+
+**Note** − The background attribute is deprecated and it is recommended to use Style Sheet for background setting.
+```html
+<tagname background = "Image URL"...>
+```
+The most frequently used image formats are JPEG, GIF and PNG images.
