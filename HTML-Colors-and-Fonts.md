@@ -64,6 +64,63 @@ The HTML <form> tag is used to create an HTML form and it has following syntax �
 </form>
 ```
 
+### HTML Form Controls
+
+There are different types of form controls that you can use to collect data using HTML form −
+
+1. Text Input Controls
+2. Checkboxes Controls
+3. Radio Box Controls
+4. Select Box Controls
+5. File Select boxes
+6. Hidden Controls
+7. Clickable Buttons
+8. Submit and Reset Button
+
+### Text Input Controls
+
+There are three types of text input used on forms −
+
+1. Single-line text input controls − This control is used for items that require only one line of user input, such as search boxes or names. They are created using HTML `<input>` tag.
+
+2. Password input controls − This is also a single-line text input but it masks the character as soon as a user enters it. They are also created using HTMl `<input>` tag.
+
+3. Multi-line text input controls − This is used when the user is required to give details that may be longer than a single sentence. Multi-line input controls are created using HTML `<textarea>` tag.
+
+### Single-line text input controls
+
+This control is used for items that require only one line of user input, such as search boxes or names. They are created using HTML `<input>` tag.
+
+### Password input controls
+
+This is also a single-line text input but it masks the character as soon as a user enters it. They are also created using HTML `<input>` tag but type attribute is set to password.
+
+### Multiple-Line Text Input Controls
+
+This is used when the user is required to give details that may be longer than a single sentence. Multi-line input controls are created using HTML `<textarea>` tag.
+
+### Checkbox Control
+
+Checkboxes are used when more than one option is required to be selected. They are also created using HTML `<input>` tag but type attribute is set to checkbox..
+
+## Radio Button Control
+
+Radio buttons are used when out of many options, just one option is required to be selected. They are also created using HTML `<input>` tag but type attribute is set to radio.
+
+### Select Box Control 
+
+A select box, also called drop down box which provides option to list down various options in the form of drop down list, from where a user can select one or more options.
+
+### File Upload Box 
+
+If you want to allow a user to upload a file to your web site, you will need to use a file upload box, also known as a file select box. This is also created using the `<input>` element but type attribute is set to file.
+
+### Button Controls
+
+There are various ways in HTML to create clickable buttons. You can also create a clickable button using `<input>` tag by setting its type attribute to button. 
+
+
+
 
 
 
