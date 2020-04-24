@@ -33,8 +33,38 @@ Fonts play a very important role in making a website more user friendly and incr
 
 **Note** −The font and basefont tags are deprecated and it is supposed to be removed in a future version of HTML. So they should not be used rather, it's suggested to use CSS styles to manipulate your fonts. But still for learning purpose, this chapter will explain font and basefont tags in detail.
 
-Set Font Size
+### Set Font Size
 
 You can set content font size using size attribute. The range of accepted values is from 1(smallest) to 7(largest). The default size of a font is 3.
+
+### Relative Font Size
+
+You can specify how many sizes larger or how many sizes smaller than the preset font size should be. You can specify it like `<font size = "+n"> or <font size = "−n">`
+
+### Setting Font Face
+
+You can set font face using face attribute but be aware that if the user viewing the page doesn't have the font installed, they will not be able to see it. Instead user will see the default font face applicable to the user's computer.
+
+### Setting Font Color
+You can set any font color you like using color attribute. You can specify the color that you want by either the color name or hexadecimal code for that color.
+
+### The `<basefont>` Element
+
+The `<basefont>` element is supposed to set a default font size, color, and typeface for any parts of the document that are not otherwise contained within a `<font>` tag. You can use the `<font>` elements to override the `<basefont>` settings.
+
+The `<basefont>` tag also takes color, size and face attributes and it will support relative font setting by giving size a value of +1 for a size larger or −2 for two sizes smaller.
+
+
+## HTML Forms
+
+The HTML <form> tag is used to create an HTML form and it has following syntax −
+```html
+<form action = "Script URL" method = "GET|POST">
+   form elements like input, textarea etc.
+</form>
+```
+
+
+
 
 
