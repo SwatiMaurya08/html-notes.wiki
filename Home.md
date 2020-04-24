@@ -11,3 +11,4 @@
 11. [HTML Frames](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Frames)
 12. [HTML Blocks and Backgrounds](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Blocks-and-Backgrounds)
 13. [HTML Colors and Fonts](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Colors-and-Fonts)
+14. [HTML Embeded Multimedia and Marquees](https://github.com/SwatiMaurya08/html-notes/wiki/Embeded-Multimedia-and-Marquees-in-HTML)
