@@ -103,7 +103,7 @@ This is used when the user is required to give details that may be longer than a
 
 Checkboxes are used when more than one option is required to be selected. They are also created using HTML `<input>` tag but type attribute is set to checkbox..
 
-## Radio Button Control
+### Radio Button Control
 
 Radio buttons are used when out of many options, just one option is required to be selected. They are also created using HTML `<input>` tag but type attribute is set to radio.
 
@@ -118,6 +118,11 @@ If you want to allow a user to upload a file to your web site, you will need to 
 ### Button Controls
 
 There are various ways in HTML to create clickable buttons. You can also create a clickable button using `<input>` tag by setting its type attribute to button. 
+
+### Hidden Form Controls
+
+Hidden form controls are used to hide data inside the page which later on can be pushed to the server. This control hides inside the code and does not appear on the actual page. For example, following hidden form is being used to keep current page number. When a user will click next page then the value of hidden control will be sent to the web server and there it will decide which page will be displayed next based on the passed current page.
+
 
 
 
