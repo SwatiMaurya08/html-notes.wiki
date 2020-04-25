@@ -13,3 +13,4 @@
 13. [HTML Colors and Fonts](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Colors-and-Fonts)
 14. [HTML Embeded Multimedia and Marquees](https://github.com/SwatiMaurya08/html-notes/wiki/Embeded-Multimedia-and-Marquees-in-HTML)
 15. [HTML Graphics](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Graphics)
+16. [HTML Layouts](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Layouts)
