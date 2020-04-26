@@ -37,6 +37,8 @@ Tip: The start tag is also called the opening tag, and the end tag the closing t
 
 ## The `<!DOCTYPE>` Declaration
 
+`<DOCTYPE! html>` : This tag is used to tells the HTML version. This currently tells that the version is HTML 5.
+
 The `<!DOCTYPE>` declaration represents the document type, and helps browsers to display web pages correctly.
 
 It must only appear once, at the top of the page (before any HTML tags).
