@@ -2,6 +2,7 @@
 
 **What is HTML?**
 
+HTML stands for Hyper Text Markup Language. It is used to design web pages using markup language. HTML is the combination of Hypertext and Markup language. Hypertext defines the link between the web pages. Markup language is used to define the text document within tag which defines the structure of web pages.
 
 1. HTML stands for Hyper Text Markup Language.
 2. HTML is the standard markup language for creating Web pages.
