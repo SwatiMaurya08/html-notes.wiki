@@ -14,7 +14,7 @@ Following are different HTML5 elements which are used to define the different pa
 5. `<aside>`: It is used to define content aside from the content (like a sidebar)
 6. `<footer>`: It is used to define a footer for a document or a section
 7. `<details>`: It is used to define additional details
-8. `<summary>`: It is used to define a heading for the <details> element
+8. `<summary>`: It is used to define a heading for the `<details>` element
 
 ### HTML Layout - Using Tables
 
@@ -22,7 +22,7 @@ The simplest and most popular way of creating layouts is using HTML `<table>` ta
 
 ### Multiple Columns Layout - Using Tables
 
-You can design your webpage to put your web content in multiple pages. You can keep your content in middle column and you can use left column to use menu and right column can be used to put advertisement or some other stuff.\
+You can design your webpage to put your web content in multiple pages. You can keep your content in middle column and you can use left column to use menu and right column can be used to put advertisement or some other stuff.
 
 ### HTML Layouts - Using DIV, SPAN
 
