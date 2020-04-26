@@ -48,3 +48,32 @@ The `<!DOCTYPE>` declaration is not case sensitive.
 The `<!DOCTYPE>` declaration for HTML5 is:
 
 `<!DOCTYPE html>`
+
+
+**Features of HTML:**
+
+* It is easy to learn and easy to use.
+* It is platform independent.
+* Images, video and audio can be added to a web page.
+* Hypertext can be added to text.
+* It is a markup language.
+
+**Why learn HTML?**
+
+* It is a simple markup language. Its implementation is easy.
+* It is used to create a website.
+* Helps in developing fundamentals about web programming.
+* Boost professional career.
+
+**Advantages:**
+
+* HTML is used to build a websites.
+* It is supported by all browsers.
+* It can be integrated with other languages like CSS, JavaScript etc.
+
+**Disadvantages:**
+
+* HTML can create only static webpages so for dynamic web page other languages have to be used.
+* Large amount of code has to be written to create a simple web page.
+* Security feature is not good.
+
