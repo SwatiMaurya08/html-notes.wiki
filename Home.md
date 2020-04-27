@@ -14,3 +14,4 @@
 14. [HTML Embeded Multimedia and Marquees](https://github.com/SwatiMaurya08/html-notes/wiki/Embeded-Multimedia-and-Marquees-in-HTML)
 15. [HTML Graphics](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Graphics)
 16. [HTML Layouts](https://github.com/SwatiMaurya08/html-notes/wiki/HTML-Layouts)
+17. [HTML Drag and Drop](https://github.com/SwatiMaurya08/html-notes/wiki/Drag-and-Drop-in-HTML)
