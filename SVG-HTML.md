@@ -35,3 +35,56 @@ In HTML5, you can embed SVG elements directly into your HTML pages.
 * The closing `</svg>` tag closes the SVG image
 
 **Note:** Since SVG is written in XML, all elements must be properly closed!
+
+
+**SVG Shapes**
+
+SVG has some predefined shape elements that can be used by developers:
+
+1. Rectangle `<rect>`
+2. Circle `<circle>`
+3. Ellipse `<ellipse>`
+4. Line `<line>`
+5. Polyline `<polyline>`
+6. Polygon `<polygon>`
+7. Path `<path>`
+
+### SVG Stroke Properties
+
+SVG offers a wide range of stroke properties. In this chapter we will look at the following:
+
+* stroke
+* stroke-width
+* stroke-linecap
+* stroke-dasharray
+
+All the stroke properties can be applied to any kind of lines, text and outlines of elements like a circle.
+
+### SVG Filters
+
+SVG Filters are used to add special effects to SVG graphics.
+
+SVG Filter Elements
+In the next chapters, we will only demonstrate a touch of the filter effects that are possible - and give you an idea of what can be done with SVG.
+
+The available filter elements in SVG are:
+
+1. <feBlend> - filter for combining images
+2. <feColorMatrix> - filter for color transforms
+3. <feComponentTransfer>
+4. <feComposite>
+5. <feConvolveMatrix>
+6. <feDiffuseLighting>
+7. <feDisplacementMap>
+8. <feFlood>
+9. <feGaussianBlur>
+10. <feImage>
+<feMerge>
+<feMorphology>
+<feOffset> - filter for drop shadows
+<feSpecularLighting>
+<feTile>
+<feTurbulence>
+<feDistantLight> - filter for lighting
+<fePointLight> - filter for lighting
+<feSpotLight> - filter for lighting
