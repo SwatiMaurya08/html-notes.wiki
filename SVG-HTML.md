@@ -69,22 +69,22 @@ In the next chapters, we will only demonstrate a touch of the filter effects tha
 
 The available filter elements in SVG are:
 
-1. <feBlend> - filter for combining images
-2. <feColorMatrix> - filter for color transforms
-3. <feComponentTransfer>
-4. <feComposite>
-5. <feConvolveMatrix>
-6. <feDiffuseLighting>
-7. <feDisplacementMap>
-8. <feFlood>
-9. <feGaussianBlur>
-10. <feImage>
-<feMerge>
-<feMorphology>
-<feOffset> - filter for drop shadows
-<feSpecularLighting>
-<feTile>
-<feTurbulence>
-<feDistantLight> - filter for lighting
-<fePointLight> - filter for lighting
-<feSpotLight> - filter for lighting
+1. `<feBlend>` - filter for combining images
+2. `<feColorMatrix>` - filter for color transforms
+3. `<feComponentTransfer>`
+4. `<feComposite>`
+5. `<feConvolveMatrix>`
+6. `<feDiffuseLighting>`
+7. `<feDisplacementMap>`
+8. `<feFlood>`
+9. `<feGaussianBlur>`
+10. `<feImage>`
+11. `<feMerge>`
+12. `<feMorphology>`
+13. <feOffset> - filter for drop shadows
+14. `<feSpecularLighting>`
+15. `<feTile>`
+16. `<feTurbulence>`
+17. `<feDistantLight>` - filter for lighting
+18. `<fePointLight>` - filter for lighting
+19. `<feSpotLight>` - filter for lighting
